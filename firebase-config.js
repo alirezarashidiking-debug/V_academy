@@ -1,6 +1,6 @@
 // Firebase web app configuration (client-side values; protect data with Firestore Rules).
 export const firebaseConfig = {
-  apiKey: "AIzaSyDE7Sbp8p46s3HdaSmNbZ661kLkcXbEhsc",
+  apiKey: "",
   authDomain: "vacademy-47130.firebaseapp.com",
   projectId: "vacademy-47130",
   storageBucket: "vacademy-47130.firebasestorage.app",
