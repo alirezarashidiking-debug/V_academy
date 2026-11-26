@@ -1,0 +1,10 @@
+{
+  "name": "v-academy-backend",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Security-hardened API foundation for V ACADEMY",
+  "main": "src/server.js",
+  "scripts": {"start":"node src/server.js", "dev":"node --watch src/server.js", "test":"node --test test/*.test.js"},
+  "engines": {"node":">=20"},
+  "dependencies": {"bcryptjs":"^2.4.3", "express":"^4.21.2", "sql.js":"^1.11.0"}
+}
