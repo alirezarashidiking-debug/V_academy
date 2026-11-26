@@ -1,0 +1,22 @@
+# Private configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Runtime database and backups
+backend/data/
+*.sqlite
+*.db
+*.backup
+
+# Dependencies/build outputs
+node_modules/
+backend/node_modules/
+dist/
+build/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
